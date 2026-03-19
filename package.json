@@ -1,0 +1,16 @@
+{
+  "name": "render-dos-bot",
+  "version": "1.0.0",
+  "description": "DoS bot for Render",
+  "main": "render-bot.js",
+  "scripts": {
+    "start": "node render-bot.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "axios": "^1.6.2"
+  },
+  "engines": {
+    "node": "20.x"
+  }
+}
